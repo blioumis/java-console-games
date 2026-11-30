@@ -696,3 +696,12 @@ attributed to their respective academic authors.
 No open-source license is granted by this repository.
 
 All applicable rights remain with their respective owners.
+
+All rights reserved for the original student-developed code and
+documentation.
+
+The games and their original implementations may not be presented as
+another person's own work or falsely attributed to someone other than
+their author. Reuse or redistribution requires the author's permission,
+except as otherwise permitted by applicable law or the GitHub platform
+terms.
